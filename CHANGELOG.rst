@@ -1,6 +1,10 @@
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Changelog for package backward_ros
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1.1.0 (2025-12-11)
+------------------
+* Stack trace output through ROS logger
+* Contributors: Ramon Viedma
 
 1.0.8 (2025-06-25)
 ------------------
