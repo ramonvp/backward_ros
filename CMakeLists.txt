@@ -33,6 +33,8 @@ if(WIN32)
   set(CMAKE_WINDOWS_EXPORT_ALL_SYMBOLS ON)
 endif()
 
+find_package(roscpp REQUIRED)
+
 ###############################################################################
 # COMPILER FLAGS
 ###############################################################################
@@ -45,7 +47,11 @@ endif()
 ###############################################################################
 # BACKWARD OBJECT
 ###############################################################################
-include_directories(include)
+include_directories(
+  include
+  ${roscpp_INCLUDE_DIRS}
+)
+
 
 add_library(backward_object OBJECT src/backward.cpp)
 target_compile_definitions(backward_object PRIVATE ${BACKWARD_DEFINITIONS})

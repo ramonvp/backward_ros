@@ -13,6 +13,7 @@
   <buildtool_depend>cmake</buildtool_depend>
 
   <depend>libdw-dev</depend>
+  <depend>roscpp</depend>
 
   <export>
     <build_type>cmake</build_type>
